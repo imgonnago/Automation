@@ -1,4 +1,4 @@
-# 건양대학교 lab-corps 과제🌳: Factory Automation System🏭 **> Lab-Corps 포스터 전시회 우수상🎖️**
+# 건양대학교 lab-corps 과제🌳: Factory Automation System🏭 **    > Lab-Corps 포스터 전시회 우수상🎖️**
 
 반도체 공장 자동화 시스템에서 롤러의 간격을 자동화 하는 시스템.
 
