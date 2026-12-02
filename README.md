@@ -2,7 +2,7 @@
 
 반도체 공장 자동화 시스템에서 롤러의 간격을 자동화 하는 시스템.
 
-**Lab-Corps 포스터 전시회 우수상🎖️**
+**⟪Lab-Corps 포스터 전시회 우수상🎖️⟫**
 
 ## 🧑‍💻Code(비선형 회귀 모델)
 **AutomationSystemCode.py**
